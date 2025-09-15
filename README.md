@@ -3,7 +3,7 @@
 SageMath programs that verify the non‑existence / existence of **2‑e.c.** (2‑existentially closed) and **2‑e.c. critical Cayley graphs** for small orders.
 
 **Groups and orders covered**
-- Cyclic groups $\mathbb{Z}_n$, especially for $n \in \{9,10,11,14\}$.
+- Cyclic groups $\mathbb{Z}_n$, especially for $n \in \\{9,10,11,14\\}$.
 - Dihedral groups $D_n$ where n is the group order, especially for $n=10, 14$. (Sage uses `DihedralGroup(n/2)` internally).
 - The elementary abelian group $\mathbb{Z}_3 \times \mathbb{Z}_3$.
 
