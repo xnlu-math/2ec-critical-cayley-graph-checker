@@ -24,7 +24,6 @@ env/
 coverage-html/
 
 # Outputs from runs
-results/
 logs/
 
 # Misc caches
