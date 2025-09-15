@@ -1,0 +1,9 @@
+Order: 9 Group: Z9
+
+Total 2-ec graphs: 0
+Total 2-ec critical graphs: 0
+
+Non-existence for 2-ec critical Cayley graphs on Z_9!
+
+Non-existence for 2-ec Cayley graphs on Z_9!
+

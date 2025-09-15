@@ -1,0 +1,31 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter / Sage temp
+.ipynb_checkpoints/
+.sage/
+
+# Tools / editors
+.vscode/
+.idea/
+.DS_Store
+
+# Test / coverage
+.pytest_cache/
+.mypy_cache/
+.coverage*
+coverage-html/
+
+# Outputs from runs
+results/
+logs/
+
+# Misc caches
+.cache/

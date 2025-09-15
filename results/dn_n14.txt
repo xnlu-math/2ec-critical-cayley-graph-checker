@@ -1,0 +1,511 @@
+Order: 14 Group: D14
+
+Found at No. 196
+Generating set size: 6
+Rotation pairs R: [1] | include r^(m/2): False
+Reflections indices: [0, 1, 3, 4]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 199
+Generating set size: 6
+Rotation pairs R: [1] | include r^(m/2): False
+Reflections indices: [0, 1, 4, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 204
+Generating set size: 6
+Rotation pairs R: [1] | include r^(m/2): False
+Reflections indices: [0, 2, 3, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 209
+Generating set size: 6
+Rotation pairs R: [1] | include r^(m/2): False
+Reflections indices: [0, 3, 4, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 215
+Generating set size: 6
+Rotation pairs R: [1] | include r^(m/2): False
+Reflections indices: [1, 2, 4, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 217
+Generating set size: 6
+Rotation pairs R: [1] | include r^(m/2): False
+Reflections indices: [1, 2, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 224
+Generating set size: 6
+Rotation pairs R: [1] | include r^(m/2): False
+Reflections indices: [2, 3, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 230
+Generating set size: 7
+Rotation pairs R: [1] | include r^(m/2): False
+Reflections indices: [0, 1, 2, 4, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 233
+Generating set size: 7
+Rotation pairs R: [1] | include r^(m/2): False
+Reflections indices: [0, 1, 3, 4, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 234
+Generating set size: 7
+Rotation pairs R: [1] | include r^(m/2): False
+Reflections indices: [0, 1, 3, 4, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 238
+Generating set size: 7
+Rotation pairs R: [1] | include r^(m/2): False
+Reflections indices: [0, 2, 3, 4, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 239
+Generating set size: 7
+Rotation pairs R: [1] | include r^(m/2): False
+Reflections indices: [0, 2, 3, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 244
+Generating set size: 7
+Rotation pairs R: [1] | include r^(m/2): False
+Reflections indices: [1, 2, 3, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 245
+Generating set size: 7
+Rotation pairs R: [1] | include r^(m/2): False
+Reflections indices: [1, 2, 4, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 320
+Generating set size: 6
+Rotation pairs R: [2] | include r^(m/2): False
+Reflections indices: [0, 1, 2, 3]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 323
+Generating set size: 6
+Rotation pairs R: [2] | include r^(m/2): False
+Reflections indices: [0, 1, 2, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 329
+Generating set size: 6
+Rotation pairs R: [2] | include r^(m/2): False
+Reflections indices: [0, 1, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 339
+Generating set size: 6
+Rotation pairs R: [2] | include r^(m/2): False
+Reflections indices: [0, 4, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 340
+Generating set size: 6
+Rotation pairs R: [2] | include r^(m/2): False
+Reflections indices: [1, 2, 3, 4]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 350
+Generating set size: 6
+Rotation pairs R: [2] | include r^(m/2): False
+Reflections indices: [2, 3, 4, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 354
+Generating set size: 6
+Rotation pairs R: [2] | include r^(m/2): False
+Reflections indices: [3, 4, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 355
+Generating set size: 7
+Rotation pairs R: [2] | include r^(m/2): False
+Reflections indices: [0, 1, 2, 3, 4]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 357
+Generating set size: 7
+Rotation pairs R: [2] | include r^(m/2): False
+Reflections indices: [0, 1, 2, 3, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 360
+Generating set size: 7
+Rotation pairs R: [2] | include r^(m/2): False
+Reflections indices: [0, 1, 2, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 364
+Generating set size: 7
+Rotation pairs R: [2] | include r^(m/2): False
+Reflections indices: [0, 1, 4, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 369
+Generating set size: 7
+Rotation pairs R: [2] | include r^(m/2): False
+Reflections indices: [0, 3, 4, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 370
+Generating set size: 7
+Rotation pairs R: [2] | include r^(m/2): False
+Reflections indices: [1, 2, 3, 4, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 375
+Generating set size: 7
+Rotation pairs R: [2] | include r^(m/2): False
+Reflections indices: [2, 3, 4, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 453
+Generating set size: 6
+Rotation pairs R: [3] | include r^(m/2): False
+Reflections indices: [0, 1, 3, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 459
+Generating set size: 6
+Rotation pairs R: [3] | include r^(m/2): False
+Reflections indices: [0, 2, 3, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 461
+Generating set size: 6
+Rotation pairs R: [3] | include r^(m/2): False
+Reflections indices: [0, 2, 4, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 462
+Generating set size: 6
+Rotation pairs R: [3] | include r^(m/2): False
+Reflections indices: [0, 2, 4, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 472
+Generating set size: 6
+Rotation pairs R: [3] | include r^(m/2): False
+Reflections indices: [1, 2, 4, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 475
+Generating set size: 6
+Rotation pairs R: [3] | include r^(m/2): False
+Reflections indices: [1, 3, 4, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 476
+Generating set size: 6
+Rotation pairs R: [3] | include r^(m/2): False
+Reflections indices: [1, 3, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 484
+Generating set size: 7
+Rotation pairs R: [3] | include r^(m/2): False
+Reflections indices: [0, 1, 2, 3, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 487
+Generating set size: 7
+Rotation pairs R: [3] | include r^(m/2): False
+Reflections indices: [0, 1, 2, 4, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 491
+Generating set size: 7
+Rotation pairs R: [3] | include r^(m/2): False
+Reflections indices: [0, 1, 3, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 493
+Generating set size: 7
+Rotation pairs R: [3] | include r^(m/2): False
+Reflections indices: [0, 2, 3, 4, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 496
+Generating set size: 7
+Rotation pairs R: [3] | include r^(m/2): False
+Reflections indices: [0, 2, 4, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 499
+Generating set size: 7
+Rotation pairs R: [3] | include r^(m/2): False
+Reflections indices: [1, 2, 3, 4, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 502
+Generating set size: 7
+Rotation pairs R: [3] | include r^(m/2): False
+Reflections indices: [1, 3, 4, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 521
+Generating set size: 6
+Rotation pairs R: [1, 2] | include r^(m/2): False
+Reflections indices: [0, 2]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 524
+Generating set size: 6
+Rotation pairs R: [1, 2] | include r^(m/2): False
+Reflections indices: [0, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 527
+Generating set size: 6
+Rotation pairs R: [1, 2] | include r^(m/2): False
+Reflections indices: [1, 3]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 530
+Generating set size: 6
+Rotation pairs R: [1, 2] | include r^(m/2): False
+Reflections indices: [1, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 532
+Generating set size: 6
+Rotation pairs R: [1, 2] | include r^(m/2): False
+Reflections indices: [2, 4]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 536
+Generating set size: 6
+Rotation pairs R: [1, 2] | include r^(m/2): False
+Reflections indices: [3, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 539
+Generating set size: 6
+Rotation pairs R: [1, 2] | include r^(m/2): False
+Reflections indices: [4, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 547
+Generating set size: 7
+Rotation pairs R: [1, 2] | include r^(m/2): False
+Reflections indices: [0, 2, 4]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 548
+Generating set size: 7
+Rotation pairs R: [1, 2] | include r^(m/2): False
+Reflections indices: [0, 2, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 551
+Generating set size: 7
+Rotation pairs R: [1, 2] | include r^(m/2): False
+Reflections indices: [0, 3, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 561
+Generating set size: 7
+Rotation pairs R: [1, 2] | include r^(m/2): False
+Reflections indices: [1, 3, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 562
+Generating set size: 7
+Rotation pairs R: [1, 2] | include r^(m/2): False
+Reflections indices: [1, 3, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 564
+Generating set size: 7
+Rotation pairs R: [1, 2] | include r^(m/2): False
+Reflections indices: [1, 4, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 570
+Generating set size: 7
+Rotation pairs R: [1, 2] | include r^(m/2): False
+Reflections indices: [2, 4, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 648
+Generating set size: 6
+Rotation pairs R: [1, 3] | include r^(m/2): False
+Reflections indices: [0, 1]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 653
+Generating set size: 6
+Rotation pairs R: [1, 3] | include r^(m/2): False
+Reflections indices: [0, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 654
+Generating set size: 6
+Rotation pairs R: [1, 3] | include r^(m/2): False
+Reflections indices: [1, 2]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 659
+Generating set size: 6
+Rotation pairs R: [1, 3] | include r^(m/2): False
+Reflections indices: [2, 3]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 663
+Generating set size: 6
+Rotation pairs R: [1, 3] | include r^(m/2): False
+Reflections indices: [3, 4]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 666
+Generating set size: 6
+Rotation pairs R: [1, 3] | include r^(m/2): False
+Reflections indices: [4, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 668
+Generating set size: 6
+Rotation pairs R: [1, 3] | include r^(m/2): False
+Reflections indices: [5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 669
+Generating set size: 7
+Rotation pairs R: [1, 3] | include r^(m/2): False
+Reflections indices: [0, 1, 2]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 673
+Generating set size: 7
+Rotation pairs R: [1, 3] | include r^(m/2): False
+Reflections indices: [0, 1, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 683
+Generating set size: 7
+Rotation pairs R: [1, 3] | include r^(m/2): False
+Reflections indices: [0, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 684
+Generating set size: 7
+Rotation pairs R: [1, 3] | include r^(m/2): False
+Reflections indices: [1, 2, 3]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 694
+Generating set size: 7
+Rotation pairs R: [1, 3] | include r^(m/2): False
+Reflections indices: [2, 3, 4]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 700
+Generating set size: 7
+Rotation pairs R: [1, 3] | include r^(m/2): False
+Reflections indices: [3, 4, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 703
+Generating set size: 7
+Rotation pairs R: [1, 3] | include r^(m/2): False
+Reflections indices: [4, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 778
+Generating set size: 6
+Rotation pairs R: [2, 3] | include r^(m/2): False
+Reflections indices: [0, 3]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 779
+Generating set size: 6
+Rotation pairs R: [2, 3] | include r^(m/2): False
+Reflections indices: [0, 4]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 784
+Generating set size: 6
+Rotation pairs R: [2, 3] | include r^(m/2): False
+Reflections indices: [1, 4]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 785
+Generating set size: 6
+Rotation pairs R: [2, 3] | include r^(m/2): False
+Reflections indices: [1, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 789
+Generating set size: 6
+Rotation pairs R: [2, 3] | include r^(m/2): False
+Reflections indices: [2, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 790
+Generating set size: 6
+Rotation pairs R: [2, 3] | include r^(m/2): False
+Reflections indices: [2, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 793
+Generating set size: 6
+Rotation pairs R: [2, 3] | include r^(m/2): False
+Reflections indices: [3, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 799
+Generating set size: 7
+Rotation pairs R: [2, 3] | include r^(m/2): False
+Reflections indices: [0, 1, 4]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 806
+Generating set size: 7
+Rotation pairs R: [2, 3] | include r^(m/2): False
+Reflections indices: [0, 3, 4]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 808
+Generating set size: 7
+Rotation pairs R: [2, 3] | include r^(m/2): False
+Reflections indices: [0, 3, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 814
+Generating set size: 7
+Rotation pairs R: [2, 3] | include r^(m/2): False
+Reflections indices: [1, 2, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 819
+Generating set size: 7
+Rotation pairs R: [2, 3] | include r^(m/2): False
+Reflections indices: [1, 4, 5]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 824
+Generating set size: 7
+Rotation pairs R: [2, 3] | include r^(m/2): False
+Reflections indices: [2, 3, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Found at No. 827
+Generating set size: 7
+Rotation pairs R: [2, 3] | include r^(m/2): False
+Reflections indices: [2, 5, 6]
+The graph is 2-ec, but not 2-ec critical.
+
+Total 2-ec graphs: 84
+Total 2-ec critical graphs: 0
+
+Non-existence for 2-ec critical Cayley graphs on D_14!
+

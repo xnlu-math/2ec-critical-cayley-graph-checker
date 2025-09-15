@@ -1,0 +1,25 @@
+Order: 9 Group: Z3 x Z3 (elementary abelian)
+Found at No. 1
+Generating pairs: [((1, 0), (2, 0)), ((0, 1), (0, 2))]
+The graph is critical 2-ec.
+
+Found at No. 2
+Generating pairs: [((1, 0), (2, 0)), ((1, 1), (2, 2))]
+The graph is critical 2-ec.
+
+Found at No. 3
+Generating pairs: [((1, 0), (2, 0)), ((1, 2), (2, 1))]
+The graph is critical 2-ec.
+
+Found at No. 4
+Generating pairs: [((0, 1), (0, 2)), ((1, 1), (2, 2))]
+The graph is critical 2-ec.
+
+Found at No. 5
+Generating pairs: [((0, 1), (0, 2)), ((1, 2), (2, 1))]
+The graph is critical 2-ec.
+
+Found at No. 6
+Generating pairs: [((1, 1), (2, 2)), ((1, 2), (2, 1))]
+The graph is critical 2-ec.
+
